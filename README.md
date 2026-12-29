@@ -1,82 +1,62 @@
-<h1>Hi there 👋</h1>
-<h2>This is CHERCED World!</h2>
-
-[![Github](https://img.shields.io/badge/-Github-000?style=flat&logo=Github&logoColor=white)](https://github.com/Cherced)
-[![Linkedin](https://img.shields.io/badge/-LinkedIn-blue?style=flat&logo=Linkedin&logoColor=white)](https://www.linkedin.com/in/cherced/)
-[![Gmail](https://img.shields.io/badge/-Gmail-c14438?style=flat&logo=Gmail&logoColor=white)](mailto:Chernandezcediel@gmail.com)
-
-<h2>Welcome to my Github page! I am (Camilo Hernandez Cediel) => cherced(); </h2>
-<code><img width="10%" src="https://static.platzi.com/static/images/footer/logo.png"></code> <a href="https://platzi.com/p/Cherced/">  => Go to my Profile </a>
-<h3>Frontend Developer</h3>
-
-<img align="right" alt="img" src="https://res.cloudinary.com/practicaldev/image/fetch/s--uqRmMHM---/c_imagga_scale,f_auto,fl_progressive,h_1080,q_auto,w_1080/https://dev-to-uploads.s3.amazonaws.com/i/2re7bewq15mpw0ghmmnd.png" width="50%" height="auto" />
-
-#### 🌱 Things I am currently working on: 
-- Develop a deep understanding of MERN stack components, including MongoDB, Express.js, React, and Node.js.
-- Enhance your skills in UI/UX design by taking courses and workshops on UI/UX design principles, tools, and technologies.
-- Develop proficiency in using design tools like Sketch, Figma, or Adobe XD for creating UI/UX designs and wireframes.
-- Build and launch at least one project that showcases your skills in MERN stack, UI/UX design, and data modeling.
-- Explore and practice data modeling and database design for non-relational databases like MongoDB.
-
-#### :muscle: Things I am challenging myself with:
-- Waking up earlier to make good use of the day
-- Coding at least 4 hours a day
-- Exercising 4 days a week
-- Improving my CV with some education apart from platzi master.
-
-#### :computer: Programming languages and tools: 
-<p>
-<br />
-<code><img width="10%" src="https://brandslogos.com/wp-content/uploads/images/react-logo-vector.svg"></code>
-<code><img width="10%" src="https://qph.fs.quoracdn.net/main-qimg-744f96b18fb3ef81b05512d78b679e25"></code>
-<code><img width="10%" src="https://redjar.com.ar/wp-content/uploads/2020/02/nodejs-logo-png-node-js-development-296-1.png"></code>
+<p align="center">
+  <img src="assets/cherced-banner.svg" alt="CHERCED — Camilo Hernández. Software engineering, design systems and applied AI." width="100%" />
 </p>
 
-<br />
-<h4 align="center">Code</h4>
 <p align="center">
-<a href='https://developer.mozilla.org/en-US/docs/Web/Guide/HTML/HTML5'>
-    <img src="https://img.shields.io/badge/html5-e34f26.svg?&style=for-the-badge&logo=html5&logoColor=white" />
-</a>
-&nbsp;
- <a href='https://developer.mozilla.org/en-US/docs/Web/CSS'>
-    <img src="https://img.shields.io/badge/css3-1572B6.svg?&style=for-the-badge&logo=css3&logoColor=white" />
-</a>
- &nbsp;
-<a href='https://sass-lang.com/'>
-    <img src="https://img.shields.io/badge/sass-cc6699.svg?&style=for-the-badge&logo=sass&logoColor=white" />
-</a>
- &nbsp;
-<a href='https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide'>
-    <img src="https://img.shields.io/badge/javascript-F7DF1E.svg?&style=for-the-badge&logo=javascript&logoColor=black" />
-</a>
-&nbsp;
-</p><hr/>
-<h4 align="center">Dev Tools</h4>
-<p align="center">
-    <a href='https://git-scm.com/'>
-    <img src='https://img.shields.io/badge/git-F05032?logo=git&style=for-the-badge&logoColor=white' />
-  </a>
-  &nbsp;
-    <a href='https://github.com/'>
-    <img src="https://img.shields.io/badge/Github-181717.svg?&style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  &nbsp;
-    <a href='https://code.visualstudio.com/'>
-    <img src="https://img.shields.io/badge/Visual studio Code-007ACC.svg?&style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-  </a>  &nbsp;
-    <a href='https://code.visualstudio.com/'>
-    <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white"/>
-  </a>
-  &nbsp;
-    <a href='https://webpack.js.org/'>
-    <img src='https://img.shields.io/badge/webpack-8DD6F9?logo=webpack&style=for-the-badge&logoColor=black' />
-  </a>
- 
-</p><hr/>
+  <a href="https://cherced-world.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/cherced/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="mailto:chernandezcediel@gmail.com">Contact</a>
+</p>
 
-<h4 align="center">GitHub Stats</h4>
-<a>
-<img align="left" src="https://github-readme-stats.vercel.app/api?username=Cherced&theme=dark&show_icons=true&line_height=27&" alt="Cherced" />
-</a>
+## Engineering systems, not just screens.
 
+I'm **Camilo Alonso Hernández Cediel**, a Colombian full-stack software developer focused on frontend architecture, composable software and product engineering. I work at the intersection of technology, user experience and business strategy.
+
+I believe the best software is built from intentional, interchangeable pieces: small enough to understand, powerful enough to compose, and designed to evolve without rewriting everything.
+
+### 01 / What I build
+
+| Domain | Focus |
+| --- | --- |
+| **Frontend architecture** | Angular, TypeScript, Signals, microfrontends, web components and modular platforms. |
+| **Design engineering** | Token-driven design systems, accessible interactions, atomic design, responsive experiences and Storybook. |
+| **Backend & integration** | NestJS, .NET, API contracts, event-driven systems, CMS integration and reusable services. |
+| **Applied AI** | Multi-model orchestration, MCP, reusable skills, context management and specification-driven development. |
+
+### 02 / The CHERCED ecosystem
+
+Independent products, libraries and research initiatives. Some are actively in development; others are architectural explorations.
+
+| Initiative | Direction |
+| --- | --- |
+| **TESSERA** | Composable frontend capabilities: design tokens, atoms, molecules, organisms, directives, services and configuration-driven composition. Angular first; framework-neutral contracts for future native and Razor adaptations. |
+| **STRATUM** | Reusable backend architecture, application services and integration patterns for .NET and NestJS. |
+| **EIDOS** | Applied AI research: modular skills, MCP, agents and model-independent interfaces. |
+| **CHERCED LAB** | A multi-model software engineering laboratory exploring coordinated delivery, durable context and evidence-based workflows. |
+| **RENDIR** | A product exploration for hybrid athletes, combining training intelligence, human-centered UX and contextual AI. |
+| **SYNERGOS** | Composable digital experiences through CMS-driven architecture and reusable web components. |
+
+### 03 / From intent to delivery
+
+
+a user problem → discovery & research → architecture & contracts → specifications
+→ isolated implementation → integration → evidence & iteration
+
+- **Compose rather than duplicate.** Typed configuration, dictionaries, events, tokens and clear public contracts over hardcoded behavior.
+- **Make complexity visible.** Small, cohesive functions and explicit dependencies. SOLID and clean architecture where they earn their place.
+- **Treat UX as engineering.** Accessibility, responsiveness, visual consistency and performance are requirements, not decoration.
+- **Use AI deliberately.** Build with evidence, retain what we learn, verify outcomes and avoid redundant work.
+
+### 04 / My technical vocabulary
+
+**Primary:** Angular · TypeScript · JavaScript · Sass · Storybook · HTML · CSS · Git
+
+**Architecture & integration:** Microfrontends · Web Components · Umbraco · REST · Event-driven architecture · NestJS · .NET · MongoDB
+
+**Research & evolution:** MCP · LLM orchestration · Python · Kotlin / Jetpack Compose · Swift / SwiftUI · Design systems across platforms
+
+---
+
+> I don't want to build the same solution a hundred times. I want to build the pieces that make the next hundred solutions better.
+
+<p align="center"><strong>CHERCED</strong> &nbsp;·&nbsp; <sub>Research. Design. Engineer. Iterate.</sub></p>
