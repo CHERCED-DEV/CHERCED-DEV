@@ -1,62 +1,66 @@
 <p align="center">
-  <img src="assets/cherced-banner.svg" alt="CHERCED — Camilo Hernández. Software engineering, design systems and applied AI." width="100%" />
+  <a href="https://cherced-world.vercel.app/en">
+    <img src="assets/cherced-banner.svg" alt="CHERCED WORLD. My name is Camilo. I design software systems that scale. Software Solutions Engineer · AI-First. Micro-frontends, .NET microservices and composable platforms." width="100%" />
+  </a>
 </p>
 
 <p align="center">
-  <a href="https://cherced-world.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+  <a href="https://cherced-world.vercel.app/en"><strong>CHERCED WORLD ↗</strong></a> &nbsp;·&nbsp;
+  <a href="https://cherced-world.vercel.app/es">ES</a> &nbsp;·&nbsp;
+  <a href="https://cherced-world.vercel.app/cv/camilo-hernandez-cv-en.pdf">CV (EN)</a> &nbsp;·&nbsp;
+  <a href="https://cherced-world.vercel.app/cv/camilo-hernandez-cv-es.pdf">CV (ES)</a> &nbsp;·&nbsp;
   <a href="https://www.linkedin.com/in/cherced/">LinkedIn</a> &nbsp;·&nbsp;
   <a href="mailto:chernandezcediel@gmail.com">Contact</a>
 </p>
 
-## Engineering systems, not just screens.
+## I design software systems that scale.
 
-I'm **Camilo Alonso Hernández Cediel**, a Colombian full-stack software developer focused on frontend architecture, composable software and product engineering. I work at the intersection of technology, user experience and business strategy.
+I'm **Camilo Alonso Hernández Cediel**, a Software Solutions Engineer with a full-stack background and a frontend architecture focus. I work at the intersection of engineering, user experience and business strategy. My goal is to build software that is as thoughtful in its architecture as it is in its experience.
 
-I believe the best software is built from intentional, interchangeable pieces: small enough to understand, powerful enough to compose, and designed to evolve without rewriting everything.
+**Angular is my framework of choice.** My work spans microfrontends, design systems, reusable libraries, web components, .NET and NestJS services, and AI-powered engineering workflows.
 
-### 01 / What I build
+### 01 / Now building
 
-| Domain | Focus |
+<p align="center">
+  <img src="assets/cherced-ecosystem.svg" alt="Six CHERCED initiatives: Tessera, Stratum, Eidos, CHERCED Lab, Rendir and Synergos." width="100%" />
+</p>
+
+Independent products, libraries and research initiatives, at different stages of development:
+
+- **TESSERA:** composable frontend platform (tokens, atoms, molecules, organisms, directives and cross-cutting services). Angular first; framework-neutral contracts for native and Razor adaptations.
+- **STRATUM:** reusable backend architecture and integration patterns for .NET and NestJS.
+- **EIDOS:** applied AI research, MCP, reusable skills and model-independent interfaces.
+- **CHERCED LAB:** a multi-model software engineering laboratory exploring coordinated delivery, resilient context and evidence-based workflows.
+- **RENDIR:** human-centered hybrid athlete product exploration, training intelligence and contextual AI.
+- **SYNERGOS:** CMS-driven, reusable web components and composable digital experiences.
+
+### 02 / Engineering capabilities
+
+| Frontend & experience | Backend & integration |
 | --- | --- |
-| **Frontend architecture** | Angular, TypeScript, Signals, microfrontends, web components and modular platforms. |
-| **Design engineering** | Token-driven design systems, accessible interactions, atomic design, responsive experiences and Storybook. |
-| **Backend & integration** | NestJS, .NET, API contracts, event-driven systems, CMS integration and reusable services. |
-| **Applied AI** | Multi-model orchestration, MCP, reusable skills, context management and specification-driven development. |
+| Angular · TypeScript · Signals · Microfrontends | .NET · NestJS · REST · Event-driven systems |
+| Design systems · Storybook · Sass · Accessibility | Clean architecture · API contracts · CMS · Storage |
 
-### 02 / The CHERCED ecosystem
+**Applied AI:** LLM orchestration · MCP · reusable skills · specification-driven development · AI harnesses.
 
-Independent products, libraries and research initiatives. Some are actively in development; others are architectural explorations.
-
-| Initiative | Direction |
-| --- | --- |
-| **TESSERA** | Composable frontend capabilities: design tokens, atoms, molecules, organisms, directives, services and configuration-driven composition. Angular first; framework-neutral contracts for future native and Razor adaptations. |
-| **STRATUM** | Reusable backend architecture, application services and integration patterns for .NET and NestJS. |
-| **EIDOS** | Applied AI research: modular skills, MCP, agents and model-independent interfaces. |
-| **CHERCED LAB** | A multi-model software engineering laboratory exploring coordinated delivery, durable context and evidence-based workflows. |
-| **RENDIR** | A product exploration for hybrid athletes, combining training intelligence, human-centered UX and contextual AI. |
-| **SYNERGOS** | Composable digital experiences through CMS-driven architecture and reusable web components. |
+**Exploring:** Python · native mobile (Kotlin / Compose and Swift / SwiftUI) · multi-platform design systems.
 
 ### 03 / From intent to delivery
 
+> Research → Architecture → Specification → Composition → Integration → Evidence → Evolution
 
-a user problem → discovery & research → architecture & contracts → specifications
-→ isolated implementation → integration → evidence & iteration
+- **Compose rather than duplicate:** typed configuration, dictionaries, events, tokens and clear public contracts instead of hardcoded behavior.
+- **Make complexity visible:** small, cohesive functions, explicit dependencies and SOLID principles where they earn their place.
+- **Treat UX as engineering:** responsive experiences, accessibility, visual consistency and web performance are requirements.
+- **Use AI deliberately:** orchestrate, preserve context, verify outcomes and learn from failures.
 
-- **Compose rather than duplicate.** Typed configuration, dictionaries, events, tokens and clear public contracts over hardcoded behavior.
-- **Make complexity visible.** Small, cohesive functions and explicit dependencies. SOLID and clean architecture where they earn their place.
-- **Treat UX as engineering.** Accessibility, responsiveness, visual consistency and performance are requirements, not decoration.
-- **Use AI deliberately.** Build with evidence, retain what we learn, verify outcomes and avoid redundant work.
+### 04 / Explore my work
 
-### 04 / My technical vocabulary
-
-**Primary:** Angular · TypeScript · JavaScript · Sass · Storybook · HTML · CSS · Git
-
-**Architecture & integration:** Microfrontends · Web Components · Umbraco · REST · Event-driven architecture · NestJS · .NET · MongoDB
-
-**Research & evolution:** MCP · LLM orchestration · Python · Kotlin / Jetpack Compose · Swift / SwiftUI · Design systems across platforms
+- [CHERCED World — Portfolio](https://cherced-world.vercel.app/en/portfolio)
+- [Synergos — Product and architecture](https://cherced-world.vercel.app/es/synergos)
+- [AI Lab — experiments and research](https://cherced-world.vercel.app/es/ai-lab)
+- [About me — professional journey](https://cherced-world.vercel.app/es/aboutMe)
 
 ---
 
-> I don't want to build the same solution a hundred times. I want to build the pieces that make the next hundred solutions better.
-
-<p align="center"><strong>CHERCED</strong> &nbsp;·&nbsp; <sub>Research. Design. Engineer. Iterate.</sub></p>
+<p align="center"><strong>CHERCED WORLD</strong> &nbsp;·&nbsp; Research. Design. Engineer. Iterate.</p>
